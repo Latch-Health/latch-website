@@ -317,3 +317,8 @@
 .more-card p{color:var(--ink-soft);margin-top:.5rem;}
 .more-card .more-link{display:inline-block;margin-top:1rem;color:var(--coral);font-weight:600;font-size:.92rem;}
 .faq-item p.faq-source{font-size:.85rem;color:var(--ink-faint);}
+
+/* Home "How Latch works" (Prepare. Adapt. Connect.) */
+.pillars.pillars-3{grid-template-columns:repeat(3,1fr);}
+@media (max-width:860px){ .pillars.pillars-3{grid-template-columns:1fr;} }
+#how + .wrap .stage-note{margin-top:3rem;}
