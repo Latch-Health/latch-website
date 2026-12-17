@@ -310,3 +310,9 @@
   nav.links a{font-size:.85rem;}
   nav.links a.btn{padding:.4rem .9rem !important;}
 }
+
+/* Home "Learn more" cards */
+.more-card{display:block;text-decoration:none;color:inherit;transition:transform .15s ease, box-shadow .15s ease;}
+.more-card:hover{transform:translateY(-2px);}
+.more-card p{color:var(--ink-soft);margin-top:.5rem;}
+.more-card .more-link{display:inline-block;margin-top:1rem;color:var(--coral);font-weight:600;font-size:.92rem;}
