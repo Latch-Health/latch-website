@@ -319,6 +319,9 @@
 .faq-item p.faq-source{font-size:.85rem;color:var(--ink-faint);}
 
 /* Home "How Latch works" (Prepare. Adapt. Connect.) */
-.pillars.pillars-3{grid-template-columns:repeat(3,1fr);}
+.pillars.pillars-3{grid-template-columns:repeat(3,1fr);gap:1.6rem;}
+.pillars.pillars-3 .pillar{border-radius:16px;padding:2rem;}
+.pillars.pillars-3 .pillar h3{font-size:1.28rem;}
+.pillars.pillars-3 .pillar p{font-size:1rem;}
 @media (max-width:860px){ .pillars.pillars-3{grid-template-columns:1fr;} }
 #how + .wrap .stage-note{margin-top:3rem;}
